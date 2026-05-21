@@ -1,0 +1,3 @@
+Modelo,Hiperparametro,Rango explorado,Valor optimo,F1 CV
+Regresion Logistica,C,"[0.001, 0.01, 0.1, 1, 10, 100]",0.1,0.6239622340731905
+SVM Lineal,C,"[0.001, 0.01, 0.1, 1, 10]",0.01,0.6213619523554346
